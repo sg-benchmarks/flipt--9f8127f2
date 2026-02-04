@@ -16,7 +16,7 @@ jobs:
           check-latest: true
           cache: true
 
-      - uses: arduino/setup-task@v1
+      - uses: arduino/setup-task@v2
 
       - uses: docker/setup-qemu-action@v2
 

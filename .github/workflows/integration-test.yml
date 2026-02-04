@@ -49,7 +49,7 @@ jobs:
           cache: "npm"
           cache-dependency-path: ui/package-lock.json
 
-      - uses: arduino/setup-task@v1
+      - uses: arduino/setup-task@v2
 
       - name: Build the binary
         run: |
