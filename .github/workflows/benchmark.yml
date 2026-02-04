@@ -49,7 +49,7 @@ jobs:
           MYSQL_ALLOW_EMPTY_PASSWORD: true
 
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
 
       - uses: actions/setup-go@v3
         with:
@@ -57,7 +57,7 @@ jobs:
           check-latest: true
           cache: true
 
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v6
 
       - name: Benchmark (SQLite)
         run: go test -bench=. ./... -run=XXX -v
